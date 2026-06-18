@@ -1,4 +1,4 @@
- # 👋 Olá, eu sou o Ítalo Santos
+ # 👋 Olá, eu sou o Italo Santos
 
 
 
